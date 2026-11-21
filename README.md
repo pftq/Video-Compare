@@ -8,7 +8,8 @@ You may also find these useful (one-click to download all [here](https://drive.g
 • [Video Frame Sync](https://github.com/pftq/Video-Frame-Sync) (syncing 2 files that drift out of sync)\
 • [Video Color Match](https://github.com/pftq/VideoColorMatch) (correcting color grading drift)\
 • [Video Splicer](https://github.com/pftq/Video-Splicer) (trim or join MP4s without re-encoding)\
-• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)
+• [Screencaps Generator](https://github.com/pftq/Screencaps-Generator) (smart screencaps selection + gallery grid sheet)\
+• [Video To Selective Color](https://github.com/pftq/Video-To-Selective-Color) (selectively leave things in color on black-and-white video)
 
 This is sensitive enough that it picks out the fact MP4s introduce a slight 20ms delay in the audio start (so re-exporting the same MP4 multiple times will cause the video/audio to be out of sync).
 
